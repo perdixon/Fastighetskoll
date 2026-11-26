@@ -1,0 +1,85 @@
+/* Prevento – design tokens v1.0 (november 2026)
+   Prefix: --pv-. Ljust tema är standard. Mörkt tema: data-theme="dark" på <html>. */
+
+:root {
+  /* Kärnpalett */
+  --pv-ink-900: #0F1A17;
+  --pv-ink-800: #18261F;
+  --pv-ink-600: #4E5C55;
+  --pv-ink-400: #9FB1A8;
+  --pv-paper-50: #EFF2EC;
+  --pv-surface: #FFFFFF;
+  --pv-line: #D6DDD4;
+  --pv-lime-400: #C8F25A;
+  --pv-lime-700: #3F6B0F;
+  --pv-coral-500: #FF6A3D;
+  --pv-coral-700: #B93A12;
+
+  /* Risknivåer: bakgrund och text */
+  --pv-risk-low-bg: #E6F5C9;       --pv-risk-low-text: #2E4F0B;
+  --pv-risk-moderate-bg: #FFF1C2;  --pv-risk-moderate-text: #6B4E00;
+  --pv-risk-elevated-bg: #FFD9C7;  --pv-risk-elevated-text: #8A2E0B;
+  --pv-risk-high-bg: #FF6A3D;      --pv-risk-high-text: #0F1A17;
+  --pv-risk-unknown-bg: #E4E8E2;   --pv-risk-unknown-text: #4E5C55;  --pv-risk-unknown-border: #9FB1A8;
+
+  /* Semantiska roller, ljust tema */
+  --pv-bg: var(--pv-paper-50);
+  --pv-bg-raised: var(--pv-surface);
+  --pv-text: var(--pv-ink-900);
+  --pv-text-muted: var(--pv-ink-600);
+  --pv-border: var(--pv-line);
+  --pv-action-bg: var(--pv-lime-400);
+  --pv-action-text: var(--pv-ink-900);
+  --pv-link: var(--pv-lime-700);
+  --pv-alert-bg: var(--pv-coral-500);
+  --pv-alert-text-on-bg: var(--pv-ink-900);
+  --pv-alert-text: var(--pv-coral-700);
+  --pv-focus-ring: 0 0 0 3px var(--pv-lime-400), 0 0 0 4px var(--pv-ink-900);
+
+  /* Typografi */
+  --pv-font-display: 'Space Grotesk', Arial, sans-serif;
+  --pv-font-text: 'Inter', Arial, sans-serif;
+  --pv-text-display: 700 48px/52px var(--pv-font-display);
+  --pv-text-h1: 700 32px/38px var(--pv-font-display);
+  --pv-text-h2: 600 24px/30px var(--pv-font-display);
+  --pv-text-h3: 600 20px/26px var(--pv-font-display);
+  --pv-text-body: 400 16px/24px var(--pv-font-text);
+  --pv-text-body-strong: 600 16px/24px var(--pv-font-text);
+  --pv-text-small: 400 14px/20px var(--pv-font-text);
+  --pv-text-caption: 400 12px/16px var(--pv-font-text);
+  --pv-tracking-display: -0.03em;
+  --pv-tracking-heading: -0.01em;
+
+  /* Avstånd, bas 4 px */
+  --pv-space-1: 4px;  --pv-space-2: 8px;  --pv-space-3: 12px; --pv-space-4: 16px;
+  --pv-space-6: 24px; --pv-space-8: 32px; --pv-space-12: 48px; --pv-space-16: 64px;
+
+  /* Hörn */
+  --pv-radius-sm: 8px;    /* fält, små element */
+  --pv-radius-md: 12px;   /* knappar */
+  --pv-radius-lg: 20px;   /* kort */
+  --pv-radius-xl: 32px;   /* stora ytor, presentation */
+  --pv-radius-pill: 999px;
+
+  /* Skugga: bara för det som ligger ovanpå */
+  --pv-shadow-overlay: 0 8px 32px rgba(15, 26, 23, 0.12);
+
+  /* Rörelse */
+  --pv-duration-fast: 150ms;
+  --pv-duration-base: 250ms;
+  --pv-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Klickytor */
+  --pv-touch-min: 44px;
+  --pv-control-height: 48px;
+}
+
+[data-theme="dark"] {
+  --pv-bg: var(--pv-ink-900);
+  --pv-bg-raised: var(--pv-ink-800);
+  --pv-text: var(--pv-paper-50);
+  --pv-text-muted: var(--pv-ink-400);
+  --pv-border: rgba(255, 255, 255, 0.12);
+  --pv-link: var(--pv-lime-400);
+  --pv-alert-text: var(--pv-coral-500);
+}

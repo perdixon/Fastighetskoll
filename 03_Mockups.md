@@ -11,7 +11,7 @@ Exempelbolag: "Gerds Fastighets AB" (grundflödet) och "Bryggans Fastigheter AB"
 | Login | Logga in | Delad vy: budskap och ett exempellarm till vänster, inloggning med e-post och lösenord eller e-legitimation till höger, länk till onboarding för nya kunder. Mockup, inget skickas. |
 | Dashboard | Risk (startsida) | Hälsning, ruta om kylan som är på väg, **Risker att agera på** (allt som behöver göras, sorterat efter brådska, med flikarna Behöver dig, Autopiloten hanterar och Alla, kostnad för att agera nu mot att vänta och en knapp per rad), fyra nyckeltal (förväntad kostnad, fel upptäckta före hyresgästen, vatten som rinner i onödan, autopilotens budget), fastigheter sorterade efter förväntad kostnad med datatäckning, elpatronens drifttimmar som diagram, väderprognos, risk per område och senaste händelser från autopiloten. Fungerar i mobil. |
 
-Alla webbvyer har samma huvudmeny: Risk, Förbrukning, Assistent, Benchmarking, Datakarta, Inventering och Autopilot. Mobilvyerna och fristående vyer (onboarding, ärendelistan, månadsrapporten) har en smal list överst med länk tillbaka till startsidan. Risk i menyn är startsidan (Dashboard). Den detaljerade riskmodellen (PlusRisk) nås via länkar därifrån.
+Alla webbvyer har samma huvudmeny: Risk, Assistent, Benchmarking, Datakarta, Inventering och Autopilot. Mobilvyerna och fristående vyer (onboarding, ärendelistan, månadsrapporten) har en smal list överst med länk tillbaka till startsidan. Risk i menyn är startsidan (Dashboard). Den detaljerade riskmodellen (PlusRisk) och förbrukningsvakten (ForbVakt) nås via länkar därifrån.
 
 ## Sida 1 – Grundflöde (mobil och DinHyresvärd)
 
