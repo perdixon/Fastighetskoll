@@ -48,6 +48,7 @@ Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, o
 | [`berakningsmodell/`](berakningsmodell/) | Kalkylen (Excel) med flikarna Kundkalkyl, Larmmodell och Faktorer. |
 | [`mockups/bilder/`](mockups/bilder/) | Skärmbilder av alla vyer. |
 | [`mockups/html/`](mockups/html/) | Klickbar prototyp – öppna `index.html` lokalt eller via länken ovan. |
-| [`mockups/kallkod/`](mockups/kallkod/) | Originalfilerna från designytan och `canvas.json`. |
+| [`mockups/kallkod/`](mockups/kallkod/) | Originalfilerna från designytan och `canvas.json` (i den gamla turkosa stilen). |
+| [`design/`](design/) | Preventos styleguide: PDF, logotyper, typsnitt och design tokens för CSS, Figma och Tailwind. |
 
 Bakgrund och viktiga beslut finns i [`00_LAS_MIG_FORST.md`](00_LAS_MIG_FORST.md).

@@ -4,100 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logga in – Prevento</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
 <style>
+/* Prevento design tokens v1.0, se design/tokens/tokens.css */
 :root{
-  --primary:#1b7a70; --primary-dark:#125a52; --teal:#2ba498; --teal-light:#e6f4f2; --teal-text:#166a61;
-  --ink:#2f2f31; --body:#4d4d4f; --muted:#64666a; --bg:#f4f5f6; --border:#dcdddf;
-  --yellow:#ffcc00; --warn-bg:#fdf4eb; --warn-text:#8a3b00;
+  --ink:#0F1A17; --ink-800:#18261F; --ink-600:#4E5C55; --ink-400:#9FB1A8; --paper:#EFF2EC; --line:#D6DDD4;
+  --lime:#C8F25A; --lime-700:#3F6B0F; --coral:#FF6A3D; --coral-700:#B93A12;
+  --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
-body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--primary)}a:hover{color:var(--primary-dark)}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--lime-700);text-underline-offset:2px}a:hover{color:var(--ink)}
 .page{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 
-/* Brand side */
-.brand{position:relative;overflow:hidden;color:#fff;padding:48px 56px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;
-  background:radial-gradient(1200px 600px at -10% 110%, #2ba498 0%, transparent 55%), linear-gradient(150deg,#1b7a70 0%,#125a52 100%)}
-.brand::after{content:"";position:absolute;right:-160px;top:-160px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(255,255,255,.12);box-shadow:0 0 0 70px rgba(255,255,255,.03),0 0 0 140px rgba(255,255,255,.02)}
-.logo{display:flex;align-items:center;gap:12px;font-family:Poppins,sans-serif;font-weight:600;font-size:22px;position:relative;z-index:1}
-.logo-mark{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.14);display:grid;place-items:center}
-.pitch{position:relative;z-index:1;max-width:520px}
-.pitch h1{font-family:Poppins,sans-serif;font-weight:600;font-size:40px;line-height:1.15;margin:0 0 16px}
-.pitch h1 em{font-style:normal;color:var(--yellow)}
-.pitch p{font-size:18px;line-height:1.55;margin:0 0 28px;color:rgba(255,255,255,.88)}
+/* Brand side: mörk yta, logotyp på mörkt */
+.brand{position:relative;overflow:hidden;color:var(--paper);background:var(--ink);padding:48px 56px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.brand::after{content:"";position:absolute;right:-120px;bottom:-120px;width:420px;height:420px;border-radius:50%;background:var(--lime);opacity:.07}
+.logo{position:relative;z-index:1}
+.logo img{height:64px;width:auto;display:block}
+.pitch{position:relative;z-index:1;max-width:540px}
+.pitch h1{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:48px;line-height:52px;letter-spacing:-0.03em;margin:0 0 20px}
+.pitch h1 em{font-style:normal;color:var(--lime)}
+.pitch p{font-size:18px;line-height:28px;margin:0 0 28px;color:var(--ink-400)}
 .points{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
-.points li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45}
+.points li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:24px;color:var(--paper)}
 .points svg{flex:none;margin-top:1px}
 
-.preview{position:relative;z-index:1;align-self:flex-start;background:#fff;color:var(--ink);border-radius:14px;padding:16px 18px;width:100%;max-width:400px;
-  box-shadow:0 20px 50px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:8px;transform:rotate(-1.5deg)}
+.preview{position:relative;z-index:1;align-self:flex-start;background:#fff;color:var(--ink);border-radius:20px;padding:18px 20px;width:100%;max-width:420px;display:flex;flex-direction:column;gap:8px}
 .preview-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.chip{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:22px;white-space:nowrap}
-.chip.warn{background:var(--warn-bg);color:var(--warn-text)}
-.preview p{margin:0;font-size:14px;line-height:1.45;color:var(--body)}
-.preview strong{font-size:15px;color:var(--ink)}
-.preview small{font-size:12px;color:var(--muted)}
+.chip{display:inline-block;font-family:'Space Grotesk',Arial,sans-serif;font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.chip.warn{background:var(--coral);color:var(--ink)}
+.preview p{margin:0;font-size:14px;line-height:20px;color:var(--ink-600)}
+.preview strong{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;font-size:18px;line-height:24px;color:var(--ink)}
+.preview small{font-size:12px;color:var(--ink-600)}
+.preview .cost{display:flex;justify-content:space-between;font-size:14px;border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
+.preview .cost b{font-variant-numeric:tabular-nums}
+.preview .cost .wait b{color:var(--coral-700)}
 
 /* Form side */
-.form-side{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:48px 24px;background:#fff}
-.card{width:100%;max-width:400px;display:flex;flex-direction:column;gap:22px}
-.card h2{font-family:Poppins,sans-serif;font-weight:600;font-size:30px;margin:0}
-.card .lead{margin:6px 0 0;color:var(--body);font-size:16px}
+.form-side{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:48px 24px;background:var(--paper)}
+.card{width:100%;max-width:420px;display:flex;flex-direction:column;gap:24px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:32px}
+.card h2{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:32px;line-height:38px;letter-spacing:-0.01em;margin:0}
+.card .lead{margin:8px 0 0;color:var(--ink-600);font-size:16px;line-height:24px}
 form{display:flex;flex-direction:column;gap:16px}
-label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:var(--ink)}
-.input{height:48px;border:1px solid var(--border);border-radius:8px;padding:0 14px;font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:#fff;transition:border-color .15s, box-shadow .15s}
-.input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(27,122,112,.18)}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--ink)}
+.input{height:48px;border:1px solid var(--line);border-radius:8px;padding:0 14px;font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:#fff;transition:border-color 150ms var(--ease),box-shadow 150ms var(--ease)}
+.input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px var(--lime),0 0 0 4px var(--ink)}
 .pw{position:relative}
 .pw .input{width:100%;padding-right:72px}
-.pw button{position:absolute;right:6px;top:6px;height:36px;padding:0 10px;border:0;background:none;color:var(--primary);font:inherit;font-size:14px;font-weight:700;cursor:pointer;border-radius:6px}
+.pw button{position:absolute;right:6px;top:6px;height:36px;padding:0 10px;border:0;background:none;color:var(--lime-700);font:inherit;font-size:14px;font-weight:600;cursor:pointer;border-radius:8px;text-decoration:underline;text-underline-offset:2px}
 .row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
-.check{flex-direction:row;align-items:center;gap:8px;font-weight:400;color:var(--body)}
-.check input{width:18px;height:18px;accent-color:var(--primary)}
-.btn{height:48px;border-radius:8px;font:inherit;font-size:16px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;transition:background .15s}
-.btn-primary{background:var(--primary);color:#fff;border:0}
-.btn-primary:hover{background:var(--primary-dark);color:#fff}
-.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--border)}
-.btn-secondary:hover{background:var(--bg);color:var(--ink)}
-.divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px}
-.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--border)}
-.signup{margin:0;font-size:15px;color:var(--body);text-align:center}
-.note{margin:0;font-size:12px;color:var(--muted);text-align:center;line-height:1.5}
+.check{flex-direction:row;align-items:center;gap:8px;font-weight:400;color:var(--ink-600)}
+.check input{width:18px;height:18px;accent-color:var(--ink)}
+.btn{height:48px;border-radius:12px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;transition:background 150ms var(--ease)}
+.btn-primary{background:var(--lime);color:var(--ink);border:0}
+.btn-primary:hover{background:#B7E544;color:var(--ink)}
+.btn-secondary{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn-secondary:hover{background:var(--paper);color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:none;box-shadow:0 0 0 3px var(--lime),0 0 0 4px var(--ink)}
+.divider{display:flex;align-items:center;gap:12px;color:var(--ink-600);font-size:12px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--line)}
+.signup{margin:0;font-size:14px;color:var(--ink-600);text-align:center}
+.signup a{font-weight:600}
+.note{margin:0;font-size:12px;line-height:16px;color:var(--ink-600);text-align:center}
 
 @media (max-width: 900px){
   .page{grid-template-columns:1fr}
   .brand{padding:28px 24px;gap:24px}
-  .pitch h1{font-size:30px}
-  .pitch p{font-size:16px;margin-bottom:0}
+  .logo img{height:44px}
+  .pitch h1{font-size:32px;line-height:38px}
+  .pitch p{font-size:16px;line-height:24px;margin-bottom:0}
   .points,.preview{display:none}
-  .form-side{padding:32px 16px}
+  .form-side{padding:24px 16px}
+  .card{padding:24px 20px}
 }
 </style>
 </head>
 <body>
 <div class="page">
   <section class="brand" aria-label="Om Prevento">
-    <div class="logo">
-      <span class="logo-mark" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 15l2 2 4-4"/></svg>
-      </span>
-      Prevento
-    </div>
+    <div class="logo"><img src="../../design/logo/prevento-logo-tagline-pa-mork.svg" alt="Prevento – Know before it breaks."></div>
 
     <div class="pitch">
       <h1>Stoppa felen <em>innan</em> hyresgästen ringer.</h1>
       <p>Sensorer, förbrukningsdata och väder blir till klara besked: vad håller på att gå sönder, hur bråttom är det och vad det kostar att vänta.</p>
       <ul class="points">
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Larm i klartext, inga grafer att tolka</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Felanmälan skapas automatiskt i ditt fastighetssystem</li>
-        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Prioritet som tar hänsyn till kylan som är på väg</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8F25A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Larm i klartext, inga grafer att tolka</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8F25A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Felanmälan skapas automatiskt i ditt fastighetssystem</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C8F25A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Prioritet som tar hänsyn till kylan som är på väg</li>
       </ul>
     </div>
 
     <div class="preview" aria-hidden="true">
-      <div class="preview-top"><small>Kvarngatan 12 · i dag 06:40</small><span class="chip warn">Åtgärda före lördag</span></div>
+      <div class="preview-top"><small>Kvarngatan 12 · i dag 06:40</small><span class="chip warn">Akut – före lördag</span></div>
       <strong>Värmepumpen startar tre gånger oftare än normalt</strong>
-      <p>−15 °C väntas på lördag. Ett stopp då kan ge frysskador. Kontroll är bokad till fredag.</p>
+      <p>−15 °C väntas på lördag. Ett stopp då kan ge frysskador.</p>
+      <div class="cost"><span>Åtgärda nu <b>≈ 4 800 kr</b></span><span class="wait">Om inget görs <b>≈ 84 000 kr</b></span></div>
     </div>
   </section>
 

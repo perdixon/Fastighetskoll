@@ -71,21 +71,24 @@ Alla webbvyer har samma huvudmeny: Risk, Assistent, Benchmarking, Datakarta, Inv
 
 ## Designspråk
 
-Mockuperna följer DinHyresvärds befintliga stil så att tjänsten känns som en del av produkten.
+Mockuperna följer Preventos styleguide v1.0 i mappen [`design/`](design/README.md): samma uttryck som i pitchdecket. Färger, typsnitt och komponenter kommer från `design/tokens/tokens.css`. Undantaget är ärendelistan (Arenden), som visar DinHyresvärds eget gränssnitt.
 
 | Användning | Värde |
 |---|---|
-| Primärfärg, knappar och länkar | #1b7a70 (turkos) |
-| Turkos, dekor | #2ba498 |
-| Ljus turkos, positiva etiketter | #e6f4f2 med text #166a61 |
-| Rubriktext | #2f2f31 |
-| Brödtext | #4d4d4f |
-| Sekundär text | #64666a |
-| Sidbakgrund | #f4f5f6 |
-| Kortkant | #dcdddf |
-| Hogia gul, markering | #ffcc00, ljus #fff5cc |
-| Varning | bakgrund #fdf4eb, text #8a3b00 |
-| Fel och akut | bakgrund #fdecea, text #8c1d18, kant #b3261e |
-| Typsnitt | Lato för text, Poppins för rubriker och stora siffror |
+| Text och mörka ytor | Ink 900 #0F1A17 |
+| Sekundär text | Ink 600 #4E5C55 |
+| Sidbakgrund | Paper 50 #EFF2EC |
+| Kort och fält | vitt, 1 px ram i Line #D6DDD4, hörn 20 px, ingen skugga |
+| Primärknapp, bara det som kräver ett klick | Lime 400 #C8F25A med ink-text, hörn 12 px, höjd 48 px |
+| Sekundärknapp | ink-ram och ink-text |
+| Länkar | Lime 700 #3F6B0F med understrykning |
+| Akut och kostnader | Coral 500 #FF6A3D med ink-text, larmtext på ljust Coral 700 #B93A12 |
+| Risknivå Låg | #E6F5C9 / #2E4F0B |
+| Risknivå Måttlig | #FFF1C2 / #6B4E00 |
+| Risknivå Förhöjd | #FFD9C7 / #8A2E0B |
+| Risknivå Hög | #FF6A3D / #0F1A17 |
+| Risknivå Okänd | #E4E8E2 / #4E5C55, streckad ram #9FB1A8 |
+| Typsnitt | Space Grotesk för rubriker och stora siffror, Inter för all text |
+| Logotyp | `design/logo/`: på ljust i menyn, med tagline på mörkt på inloggningen |
 
-Principer: status visas alltid med text och inte bara färg, klickytor minst 44 px, "Okänd" visas med streckad ram, kostnader som inte är kända visas som "[belopp]".
+Principer: lime betyder agera och används aldrig som text på ljus bakgrund, korall betyder bråttom, status visas alltid med text och inte bara färg, klickytor minst 44 px, fokus visas med en limegrön ring, "Okänd" visas med streckad ram, kostnader som inte är kända visas som "[belopp]".

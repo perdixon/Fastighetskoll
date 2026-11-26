@@ -16,6 +16,7 @@ Allt material är koncept och mockups. Siffror i mockuperna är exempeldata om i
 | `mockups/bilder/` | Skärmbilder (PNG) av alla vyer. Siffran först i filnamnet anger vilken sida vyn hör till. |
 | `mockups/html/` | Alla vyer som fristående HTML-filer. Öppna `index.html` för att klicka runt. |
 | `mockups/kallkod/` | Originalfilerna från designytan (`.dc.html`) och `canvas.json` med layout, sidor och anteckningar. |
+| `design/` | Preventos styleguide v1.0 med logotyper, typsnitt och design tokens. Mockuperna i `mockups/html/` följer den. |
 
 ## Förslag på hur du startar i en ny Claude-konversation
 

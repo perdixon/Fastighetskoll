@@ -4,22 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Risk – Prevento</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
 <style>
 :root{
-  --primary:#1b7a70; --primary-dark:#125a52; --teal:#2ba498; --teal-light:#e6f4f2; --teal-text:#166a61;
-  --ink:#2f2f31; --body:#4d4d4f; --muted:#64666a; --bg:#f4f5f6; --border:#dcdddf; --line:#e2e3e4;
-  --yellow:#ffcc00; --yellow-light:#fff5cc;
-  --warn-bg:#fdf4eb; --warn-text:#8a3b00; --warn-border:#f0c9a3;
-  --crit-bg:#fdecea; --crit-text:#8c1d18; --crit-border:#b3261e;
-  --amber-bg:#fff4d6; --amber-text:#6b4e00;
-  --shadow:0 1px 2px rgba(16,24,40,.04), 0 4px 16px rgba(16,24,40,.05);
+  /* Prevento design tokens v1.0, se design/tokens/tokens.css */
+  --primary:#3F6B0F; --primary-dark:#0F1A17; --teal:#3F6B0F; --teal-light:#E6F5C9; --teal-text:#2E4F0B;
+  --ink:#0F1A17; --body:#18261F; --muted:#4E5C55; --bg:#EFF2EC; --border:#D6DDD4; --line:#D6DDD4;
+  --lime:#C8F25A; --yellow:#C8F25A; --yellow-light:#E6F5C9;
+  --warn-bg:#FFD9C7; --warn-text:#8A2E0B; --warn-border:#F5B89E;
+  --crit-bg:#FF6A3D; --crit-text:#B93A12; --crit-border:#FF6A3D;
+  --amber-bg:#FFF1C2; --amber-text:#6B4E00;
+  --unknown-bg:#E4E8E2; --unknown-border:#9FB1A8;
+  --shadow:none; --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink)}
+body{margin:0;background:var(--bg);font-family:Inter,Arial,sans-serif;color:var(--ink)}
 a{color:var(--primary)}a:hover{color:var(--primary-dark)}
-h1,h2,h3{margin:0}
-.num{font-family:Poppins,sans-serif;font-weight:600;font-variant-numeric:tabular-nums}
+h1,h2,h3{margin:0;font-family:'Space Grotesk',Arial,sans-serif;letter-spacing:-0.01em}
+a{text-underline-offset:2px}
+.num{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
 
 /* Header */
 
@@ -28,29 +31,31 @@ main{max-width:1240px;margin:0 auto;padding:28px 24px 48px;display:flex;flex-dir
 /* Greeting */
 .greet{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
 .greet p{margin:0 0 4px;font-size:14px;color:var(--muted)}
-.greet h1{font-family:Poppins,sans-serif;font-weight:600;font-size:30px}
+.greet h1{font-weight:700;font-size:32px;line-height:38px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;font-size:15px;font-weight:700;text-decoration:none;white-space:nowrap}
-.btn-primary{background:var(--primary);color:#fff}.btn-primary:hover{background:var(--primary-dark);color:#fff}
-.btn-ghost{background:#fff;border:1px solid var(--border);color:var(--ink)}.btn-ghost:hover{background:var(--bg);color:var(--ink)}
+.btn-primary{background:var(--lime);color:var(--ink);border:0}.btn-primary:hover{background:#B7E544;color:var(--ink)}
+.btn{border-radius:12px;font-family:Inter,Arial,sans-serif;font-weight:600;cursor:pointer;transition:background 150ms var(--ease)}
+.btn-ghost{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}.btn-ghost:hover{background:var(--bg);color:var(--ink)}
 
 /* Alert */
-.alert{background:var(--warn-bg);border:1px solid var(--warn-border);border-left:6px solid #c2620a;border-radius:12px;padding:18px 20px;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center}
-.alert h2{font-size:17px;color:#6e3000;margin-bottom:4px}
-.alert p{margin:0;font-size:15px;line-height:1.5;color:#6e3000}
+.alert{background:var(--crit-bg);border:0;border-radius:20px;padding:18px 20px;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center}
+.alert h2{font-size:20px;line-height:26px;color:var(--ink);margin-bottom:4px}
+.alert p{margin:0;font-size:16px;line-height:24px;color:var(--ink)}
+.alert .btn-ghost{background:rgba(255,255,255,.3)}
 .alert .actions{display:flex;gap:8px;flex-wrap:wrap}
 
 /* KPI */
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.card{background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow)}
+.card{background:#fff;border:1px solid var(--border);border-radius:20px}
 .kpi{padding:18px 20px;display:flex;flex-direction:column;gap:6px}
 .kpi .label{font-size:14px;color:var(--body);display:flex;align-items:center;gap:8px}
-.kpi .value{font-size:30px;color:var(--ink);line-height:1.1}
+.kpi .value{font-size:36px;color:var(--ink);line-height:1.1;letter-spacing:-0.03em}
 .kpi .sub{font-size:13px;color:var(--muted)}
 .delta{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;padding:2px 8px;border-radius:22px}
 .delta.good{background:var(--teal-light);color:var(--teal-text)}
 .delta.bad{background:var(--warn-bg);color:var(--warn-text)}
 .meter{height:8px;border-radius:4px;background:var(--bg);overflow:hidden;margin-top:4px}
-.meter span{display:block;height:100%;background:var(--primary);border-radius:4px}
+.meter span{display:block;height:100%;background:var(--ink);border-radius:4px}
 
 /* Layout */
 .grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;align-items:start}
@@ -63,11 +68,11 @@ main{max-width:1240px;margin:0 auto;padding:28px 24px 48px;display:flex;flex-dir
 
 /* Chips */
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:3px 10px;border-radius:22px;white-space:nowrap}
-.chip.high{background:var(--crit-bg);color:var(--crit-text)}
+.chip.high{background:var(--crit-bg);color:var(--ink)}
 .chip.elev{background:var(--warn-bg);color:var(--warn-text)}
 .chip.mod{background:var(--amber-bg);color:var(--amber-text)}
 .chip.low{background:var(--teal-light);color:var(--teal-text)}
-.chip.unknown{background:#fff;color:var(--body);border:1px dashed var(--body)}
+.chip.unknown{background:var(--unknown-bg);color:var(--muted);border:1px dashed var(--unknown-border)}
 .chip.dashed{border:1px dashed currentColor}
 .show-sm{display:none}
 
@@ -77,15 +82,15 @@ main{max-width:1240px;margin:0 auto;padding:28px 24px 48px;display:flex;flex-dir
 .props td{padding:12px 10px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
 .props tr:last-child td{border-bottom:0}
 .props tbody tr{cursor:default;transition:background .12s}
-.props tbody tr:hover,.props tbody tr:focus{background:#fafbfb;outline:none}
+.props tbody tr:hover,.props tbody tr:focus{background:#F6F8F4;outline:none}
 .props tbody tr:focus-visible{box-shadow:inset 3px 0 0 var(--primary)}
 .prop-name{font-weight:700;color:var(--ink);text-decoration:none}
 .prop-sub{display:block;font-size:13px;color:var(--muted);margin-top:2px}
 .bar-cell{width:34%}
 .bar-wrap{display:flex;align-items:center;gap:10px}
 .bar-track{flex:1;height:10px;position:relative}
-.bar{position:absolute;left:0;top:0;height:10px;background:var(--primary);border-radius:0 4px 4px 0}
-.bar.uncertain{background:repeating-linear-gradient(135deg,var(--primary) 0 3px,#8cc9c2 3px 6px)}
+.bar{position:absolute;left:0;top:0;height:10px;background:var(--ink);border-radius:0 4px 4px 0}
+.bar.uncertain{background:repeating-linear-gradient(135deg,var(--ink) 0 3px,#9FB1A8 3px 6px)}
 .bar-val{font-size:14px;font-weight:700;min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
 .coverage{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--body)}
 .coverage .ring{flex:none}
@@ -94,7 +99,7 @@ main{max-width:1240px;margin:0 auto;padding:28px 24px 48px;display:flex;flex-dir
 /* Chart */
 .chart-box{position:relative}
 .chart-box > svg{display:block;width:100%;height:auto;overflow:visible}
-.chart-box .axis text{font-size:12px;fill:var(--muted);font-family:Lato,sans-serif}
+.chart-box .axis text{font-size:12px;fill:var(--muted);font-family:Inter,Arial,sans-serif}
 .chart-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--body);margin-top:8px}
 .chart-legend span{display:inline-flex;align-items:center;gap:6px}
 .sw{width:14px;height:10px;border-radius:2px;display:inline-block}
@@ -117,8 +122,8 @@ details.table-view td,details.table-view th{padding:4px 12px 4px 0;text-align:le
 .day .w{font-size:11px;color:var(--muted)}
 .day.cold{background:var(--warn-bg)}
 .day.cold .d,.day.cold .w{color:var(--warn-text)}
-.day.severe{background:var(--crit-bg);outline:2px solid var(--crit-border);outline-offset:-2px}
-.day.severe .d,.day.severe .w{color:var(--crit-text)}
+.day.severe{background:var(--crit-bg)}
+.day.severe .d,.day.severe .w{color:var(--ink)}
 .weather-note{margin:12px 0 0;font-size:14px;line-height:1.5;color:var(--body)}
 
 /* Lists */
@@ -143,35 +148,36 @@ details.table-view td,details.table-view th{padding:4px 12px 4px 0;text-align:le
 .area-row .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
 
 .risks{scroll-margin-top:80px}
-.tabs{display:flex;gap:4px;background:var(--bg);padding:4px;border-radius:10px;flex-wrap:wrap}
-.tabs button{border:0;background:none;font:inherit;font-size:14px;font-weight:700;color:var(--body);padding:8px 12px;border-radius:7px;cursor:pointer;min-height:36px}
-.tabs button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.tabs{display:flex;gap:4px;background:var(--bg);padding:4px;border-radius:999px;flex-wrap:wrap}
+.tabs button{border:0;background:none;font:inherit;font-size:14px;font-weight:600;color:var(--muted);padding:8px 14px;border-radius:999px;cursor:pointer;min-height:40px}
+.tabs button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--border)}
 .count{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:10px;background:var(--line);color:var(--ink);font-size:12px;text-align:center}
-.tabs button[aria-selected="true"] .count{background:var(--primary);color:#fff}
+.tabs button[aria-selected="true"] .count{background:var(--ink);color:var(--lime)}
 .risk-head,.risk{display:grid;grid-template-columns:160px minmax(0,1fr) 220px 215px;gap:16px;align-items:center}
 .risk-head{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);padding:0 17px 0 21px}
 .risk-list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
-.risk{padding:16px 16px 16px 14px;border:1px solid var(--border);border-left:6px solid var(--muted);border-radius:12px;background:#fff;transition:box-shadow .15s,transform .15s,opacity .2s}
-.risk:hover{box-shadow:0 6px 18px rgba(16,24,40,.08);transform:translateY(-1px)}
-.risk.p-now{border-color:#f3b8b3;border-left-color:var(--crit-border);background:#fff7f6}
-.risk.p-elev{border-color:var(--warn-border);border-left-color:#c2620a;background:#fffaf5}
-.risk.p-mod{border-left-color:#d9a400;background:#fffdf5}
-.risk.p-unknown{border-left-color:#9a9ca0}
-.risk.p-low{border-left-color:var(--teal)}
+.risk{padding:16px 16px 16px 14px;border:1px solid var(--border);border-left:6px solid var(--muted);border-radius:20px;background:#fff;transition:border-color 150ms var(--ease),opacity 250ms var(--ease)}
+.risk:hover{border-color:var(--ink)}
+.risk.p-now{border-color:#FFB79A;border-left-color:#FF6A3D;background:#FFF1EB}
+.risk.p-elev{border-color:var(--warn-border);border-left-color:#F5B89E;background:#FFFAF7}
+.risk.p-mod{border-left-color:#E8C34A;background:#FFFCF0}
+.risk.p-unknown{border-left-color:#9FB1A8}
+.risk.p-low{border-left-color:#9CCB3B}
 .risk .chip{font-size:14px;padding:5px 12px;gap:6px}
+.chip{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;border-radius:999px}
 .risk .chip svg{flex:none}
 .risk .what{display:flex;flex-direction:column;gap:3px;min-width:0}
-.risk .what b{font-size:16px;color:var(--ink)}
+.risk .what b{font-family:'Space Grotesk',Arial,sans-serif;font-size:18px;font-weight:600;color:var(--ink)}
 .risk .what span{font-size:14px;color:var(--body);line-height:1.45}
 .risk .cost{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--muted)}
 .risk .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
 .risk .cost .wait b{color:var(--crit-text)}
 .risk .act{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}
 .risk .act .btn{min-height:40px;font-size:14px;padding:0 14px}
-.risk .status{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--teal-text)}
+.risk .status{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--teal-text);background:var(--teal-light);padding:6px 12px;border-radius:999px}
 .risk.done{opacity:.55;background:#fff;border-left-color:var(--line)}
 .risk.done .what b{text-decoration:line-through}
-.chip.now{background:var(--crit-bg);color:var(--crit-text);border:1px solid var(--crit-border)}
+.chip.now{background:var(--crit-bg);color:var(--ink)}
 .chip.ok{background:var(--teal-light);color:var(--teal-text)}
 .risk-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px;font-size:14px;color:var(--body)}
 .risk-foot a{font-weight:700;text-decoration:none}
@@ -204,28 +210,30 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
 }
 </style>
 <style id="pv-shared">
-.pv-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e2e3e4;padding:10px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-family:Lato,'Segoe UI',Arial,sans-serif;box-sizing:border-box}
+.pv-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #D6DDD4;padding:12px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-family:Inter,Arial,sans-serif;box-sizing:border-box}
 .pv-brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
-.pv-name{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:#1b7a70}
-.pv-tier{font-size:12px;font-weight:700;color:#2f2f31;background:#ffcc00;padding:3px 10px;border-radius:22px}
-.pv-nav{display:flex;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none}
+.pv-brand img{height:24px;width:auto;display:block}
+.pv-tier{font-family:'Space Grotesk',Arial,sans-serif;font-size:12px;font-weight:600;color:#0F1A17;background:#E4E8E2;padding:3px 10px;border-radius:999px}
+.pv-nav{display:flex;gap:4px;min-width:0;overflow-x:auto;scrollbar-width:none}
 .pv-nav::-webkit-scrollbar{display:none}
-.pv-nav a{padding:8px 12px;border-radius:6px;font-size:15px;text-decoration:none;color:#4d4d4f;white-space:nowrap}
-.pv-nav a:hover{background:#f4f5f6;color:#2f2f31}
-.pv-nav a[aria-current]{background:#fff5cc;color:#2f2f31;font-weight:700}
-.pv-user{display:flex;align-items:center;gap:10px;font-size:14px;color:#64666a;flex:none}
-.pv-avatar{width:34px;height:34px;border-radius:50%;background:#e6f4f2;color:#166a61;display:grid;place-items:center;font-weight:700;font-size:14px}
-.pv-user a{color:#1b7a70;font-size:14px}
+.pv-nav a{padding:8px 14px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:#4E5C55;white-space:nowrap;transition:background 150ms cubic-bezier(.2,.7,.2,1),color 150ms}
+.pv-nav a:hover{background:#EFF2EC;color:#0F1A17}
+.pv-nav a[aria-current]{background:#0F1A17;color:#EFF2EC}
+.pv-user{display:flex;align-items:center;gap:10px;font-size:14px;color:#4E5C55;flex:none}
+.pv-avatar{width:36px;height:36px;border-radius:50%;background:#0F1A17;color:#C8F25A;display:grid;place-items:center;font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;font-size:14px}
+.pv-user a{color:#3F6B0F;font-size:14px;font-weight:600}
+.pv-user a:hover{color:#0F1A17}
+a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:none;box-shadow:0 0 0 3px #C8F25A,0 0 0 4px #0F1A17}
 @media (max-width:1100px){.pv-company{display:none}}
 @media (max-width:760px){.pv-header{flex-wrap:wrap;padding:10px 16px;gap:8px}.pv-nav{order:3;width:100%}}
-.pv-demobar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#125a52;color:#fff;padding:8px 16px;font:14px Lato,'Segoe UI',Arial,sans-serif;box-sizing:border-box}
-.pv-demobar a{color:#fff;font-weight:700;text-decoration:none;padding:4px 8px;border-radius:6px}
-.pv-demobar a:hover{background:rgba(255,255,255,.12);color:#fff}
-.pv-demobar span{opacity:.8}
+.pv-demobar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0F1A17;color:#EFF2EC;padding:8px 16px;font:14px Inter,Arial,sans-serif;box-sizing:border-box}
+.pv-demobar a{color:#C8F25A;font-weight:600;text-decoration:none;padding:4px 8px;border-radius:8px}
+.pv-demobar a:hover{background:rgba(255,255,255,.1);color:#C8F25A}
+.pv-demobar span{color:#9FB1A8}
 </style>
 </head>
 <body>
-<header class="pv-header"><a class="pv-brand" href="Dashboard.html"><span class="pv-name">Prevento</span><span class="pv-tier">Plus</span></a><nav class="pv-nav" aria-label="Huvudmeny"><a href="Dashboard.html" aria-current="page">Risk</a><a href="PlusAssistent.html">Assistent</a><a href="PlusBenchmark.html">Benchmarking</a><a href="PlusDatakarta.html">Datakarta</a><a href="PlusInventering.html">Inventering</a><a href="AutoInstallning.html">Autopilot</a></nav><div class="pv-user"><span class="pv-company">Bryggans Fastigheter AB</span><span class="pv-avatar" aria-hidden="true">MB</span><a href="Login.html">Logga ut</a></div></header>
+<header class="pv-header"><a class="pv-brand" href="Dashboard.html"><img src="../../design/logo/prevento-logo-pa-ljus.svg" alt="Prevento"><span class="pv-tier">Plus</span></a><nav class="pv-nav" aria-label="Huvudmeny"><a href="Dashboard.html" aria-current="page">Risk</a><a href="PlusAssistent.html">Assistent</a><a href="PlusBenchmark.html">Benchmarking</a><a href="PlusDatakarta.html">Datakarta</a><a href="PlusInventering.html">Inventering</a><a href="AutoInstallning.html">Autopilot</a></nav><div class="pv-user"><span class="pv-company">Bryggans Fastigheter AB</span><span class="pv-avatar" aria-hidden="true">MB</span><a href="Login.html">Logga ut</a></div></header>
 
 <main>
   <div class="greet">
@@ -240,7 +248,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
   </div>
 
   <section class="alert" aria-label="Behöver uppmärksamhet">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8a3b00" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0F1A17" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
     <div>
       <h2>Kyla på väg: −15 °C på lördag</h2>
       <p>Värmepumpen på <strong>Kvarngatan 12</strong> är den största risken. Autopiloten har bokat en kontroll till fredag. Rören i tvättstugan på <strong>Storgatan 9A</strong> behöver du kolla före fredag.</p>
@@ -332,11 +340,11 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
           <div class="tooltip" id="ep-tt" role="status"></div>
         </div>
         <div class="chart-legend">
-          <span><i class="sw" style="background:#e6f4f2;border:1px solid #b7ddd8"></i>Normalt för huset (0–2 h)</span>
-          <span><i class="sw" style="background:#1b7a70;height:3px"></i>Timmar per dygn</span>
+          <span><i class="sw" style="background:#E6F5C9;border:1px solid #C9DDB0"></i>Normalt för huset (0–2 h)</span>
+          <span><i class="sw" style="background:#0F1A17;height:3px"></i>Timmar per dygn</span>
         </div>
         <div class="insight">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1b7a70" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v5h1"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3F6B0F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M11 12h1v5h1"/></svg>
           <span>När värmepumpen inte orkar tar elpatronen över. Det kostar ungefär <strong>3 gånger mer per kWh</strong> och är ofta det första tecknet på att pumpen är på väg att gå sönder.</span>
         </div>
         <details class="table-view"><summary>Visa som tabell</summary><table id="ep-table"><thead><tr><th>Datum</th><th>Timmar</th></tr></thead><tbody></tbody></table></details>
@@ -373,15 +381,15 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
         <div class="section-head"><h2 id="act-h">Senaste från autopiloten</h2><a href="AutoLogg.html">Hela loggen →</a></div>
         <ul class="list">
           <li>
-            <span class="ico teal" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#166a61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="ico teal" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E4F0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
             <div class="body"><span class="title">Rinnande toalett fixad</span><span class="text">Jungmansgatan 1, lgh 1101. Sms skickat, nattflödet normalt igen.</span><span class="meta">I dag 07:40 · 0 kr</span></div>
           </li>
           <li>
-            <span class="ico teal" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#166a61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <span class="ico teal" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E4F0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
             <div class="body"><span class="title">Öppet fönster stängt</span><span class="text">Storgatan 9A, lgh 1002. Tillbaka på 21 °C efter 45 minuter.</span><span class="meta">I går 15:20 · 0 kr</span></div>
           </li>
           <li>
-            <span class="ico warn" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8a3b00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
+            <span class="ico warn" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A2E0B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
             <div class="body"><span class="title">Kontroll av värmepump bokad</span><span class="text">Kvarngatan 12, fredag. Felanmälan 10482 skapad. Pumpbyte på Storgatan 9A samordnat i samma besök.</span><span class="meta">24 nov · 14 400 kr</span></div>
           </li>
         </ul>
@@ -498,8 +506,8 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
   ];
   var max = 84000;
   var ring = function (p) {
-    var r = 8, c = 2 * Math.PI * r, col = p < 50 ? '#8a3b00' : '#1b7a70';
-    return '<svg class="ring" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="' + r + '" fill="none" stroke="#e2e3e4" stroke-width="3"/>' +
+    var r = 8, c = 2 * Math.PI * r, col = p < 50 ? '#B93A12' : '#0F1A17';
+    return '<svg class="ring" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="' + r + '" fill="none" stroke="#D6DDD4" stroke-width="3"/>' +
       '<circle cx="11" cy="11" r="' + r + '" fill="none" stroke="' + col + '" stroke-width="3" stroke-linecap="round" stroke-dasharray="' + (c * p / 100) + ' ' + c + '" transform="rotate(-90 11 11)"/></svg>';
   };
   var body = document.getElementById('props-body');
@@ -524,7 +532,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
     var html = '<strong>' + p.name + '</strong>';
     if (p.parts) {
       p.parts.forEach(function (x) { html += '<div class="tt-row"><span>' + x[0] + '</span><b>' + (typeof x[1] === 'number' ? fmt(x[1]) + ' kr' : x[1]) + '</b></div>'; });
-      html += '<div class="tt-row" style="border-top:1px solid #e2e3e4;margin-top:4px;padding-top:4px"><span>Totalt</span><b>' + fmt(p.cost) + ' kr</b></div>';
+      html += '<div class="tt-row" style="border-top:1px solid #D6DDD4;margin-top:4px;padding-top:4px"><span>Totalt</span><b>' + fmt(p.cost) + ' kr</b></div>';
     } else {
       html += 'Datatäckning ' + p.cov + ' %. För lite data för att bedöma.';
     }
@@ -564,33 +572,33 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
 
   var axis = el('g', { 'class': 'axis' });
   [0, 2, 4, 6, 8, 10].forEach(function (v) {
-    el('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 0 ? '#c9cacc' : '#eceded', 'stroke-width': 1 }, axis);
+    el('line', { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 0 ? '#9FB1A8' : '#E4E8E2', 'stroke-width': 1 }, axis);
     var t = el('text', { x: m.l - 8, y: y(v) + 4, 'text-anchor': 'end' }, axis); t.textContent = v + ' h';
   });
   [0, 7, 14, 21, 29].forEach(function (i) {
     var t = el('text', { x: x(i), y: H - 8, 'text-anchor': i === 0 ? 'start' : i === 29 ? 'end' : 'middle' }, axis); t.textContent = label(i);
   });
   // normal band
-  el('rect', { x: m.l, y: y(2), width: iw, height: y(0) - y(2), fill: '#e6f4f2' });
+  el('rect', { x: m.l, y: y(2), width: iw, height: y(0) - y(2), fill: '#E6F5C9' });
   // area + line
   var d = hours.map(function (v, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1); }).join(' ');
   var defs = el('defs', {});
   var grad = el('linearGradient', { id: 'epg', x1: 0, x2: 0, y1: 0, y2: 1 }, defs);
-  el('stop', { offset: '0%', 'stop-color': '#1b7a70', 'stop-opacity': 0.22 }, grad);
-  el('stop', { offset: '100%', 'stop-color': '#1b7a70', 'stop-opacity': 0 }, grad);
+  el('stop', { offset: '0%', 'stop-color': '#0F1A17', 'stop-opacity': 0.12 }, grad);
+  el('stop', { offset: '100%', 'stop-color': '#0F1A17', 'stop-opacity': 0 }, grad);
   el('path', { d: d + ' L' + x(29) + ' ' + y(0) + ' L' + x(0) + ' ' + y(0) + ' Z', fill: 'url(#epg)' });
-  el('path', { d: d, fill: 'none', stroke: '#1b7a70', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' });
+  el('path', { d: d, fill: 'none', stroke: '#0F1A17', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' });
   // direct label on last point
-  el('circle', { cx: x(29), cy: y(hours[29]), r: 4.5, fill: '#1b7a70', stroke: '#fff', 'stroke-width': 2 });
-  var lt = el('text', { x: x(29) - 10, y: y(hours[29]) - 12, 'text-anchor': 'end', 'font-size': 13, 'font-weight': 700, fill: '#2f2f31', 'font-family': 'Lato, sans-serif' });
+  el('circle', { cx: x(29), cy: y(hours[29]), r: 4.5, fill: '#0F1A17', stroke: '#fff', 'stroke-width': 2 });
+  var lt = el('text', { x: x(29) - 10, y: y(hours[29]) - 12, 'text-anchor': 'end', 'font-size': 13, 'font-weight': 700, fill: '#0F1A17', 'font-family': 'Inter, Arial, sans-serif' });
   lt.textContent = '9,1 h i går';
-  el('line', { x1: x(13.6), y1: y(3.7), x2: x(15.85), y2: y(2.45), stroke: '#64666a', 'stroke-width': 1 });
-  var ann = el('text', { x: x(13.4), y: y(3.8), 'text-anchor': 'end', 'font-size': 12, fill: '#64666a', 'font-family': 'Lato, sans-serif' });
+  el('line', { x1: x(13.6), y1: y(3.7), x2: x(15.85), y2: y(2.45), stroke: '#4E5C55', 'stroke-width': 1 });
+  var ann = el('text', { x: x(13.4), y: y(3.8), 'text-anchor': 'end', 'font-size': 12, fill: '#4E5C55', 'font-family': 'Inter, Arial, sans-serif' });
   ann.textContent = 'Över det normala sedan 13 nov';
 
   // hover layer
-  var cross = el('line', { y1: m.t, y2: m.t + ih, stroke: '#64666a', 'stroke-width': 1, 'stroke-dasharray': '3 3', opacity: 0 });
-  var dot = el('circle', { r: 5, fill: '#1b7a70', stroke: '#fff', 'stroke-width': 2, opacity: 0 });
+  var cross = el('line', { y1: m.t, y2: m.t + ih, stroke: '#4E5C55', 'stroke-width': 1, 'stroke-dasharray': '3 3', opacity: 0 });
+  var dot = el('circle', { r: 5, fill: '#0F1A17', stroke: '#fff', 'stroke-width': 2, opacity: 0 });
   var hit = el('rect', { x: m.l, y: m.t, width: iw, height: ih, fill: 'transparent', tabindex: 0, style: 'cursor:crosshair;outline:none' });
   var ebox = document.getElementById('ep-box'), ett = document.getElementById('ep-tt'), cur = 29;
   var showEp = function (i) {
@@ -598,7 +606,7 @@ footer{text-align:center;font-size:13px;color:var(--muted);padding:0 24px 32px}
     var v = hours[cur];
     cross.setAttribute('x1', x(cur)); cross.setAttribute('x2', x(cur)); cross.setAttribute('opacity', 1);
     dot.setAttribute('cx', x(cur)); dot.setAttribute('cy', y(v)); dot.setAttribute('opacity', 1);
-    ett.innerHTML = '<strong>' + label(cur) + '</strong>' + String(v).replace('.', ',') + ' timmar · ' + (v > 2 ? '<span style="color:#8a3b00;font-weight:700">över det normala</span>' : 'normalt');
+    ett.innerHTML = '<strong>' + label(cur) + '</strong>' + String(v).replace('.', ',') + ' timmar · ' + (v > 2 ? '<span style="color:#B93A12;font-weight:600">över det normala</span>' : 'normalt');
     var sc = ebox.clientWidth / W;
     var px = x(cur) * sc, left = px + 12;
     if (left + ett.offsetWidth > ebox.clientWidth) left = px - ett.offsetWidth - 12;
