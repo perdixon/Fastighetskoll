@@ -6,11 +6,13 @@
 
 Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, och då är felet redan akut och dyrt. Prevento samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar och gör om den till klara besked: **vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.**
 
-## Produktdemo
+## Pitch och produktdemo
 
-[![Se produktdemon (1:48)](demo/poster.png)](https://perdixon.github.io/Fastighetskoll/demo/Prevento_demo.mp4)
+[![Se pitch och produktdemo (3:22)](demo/poster_pitch_och_demo.png)](https://perdixon.github.io/Fastighetskoll/demo/Prevento_pitch_och_demo.mp4)
 
-En 1:48 lång genomgång med svenska textremsor: [spela upp videon](https://perdixon.github.io/Fastighetskoll/demo/Prevento_demo.mp4) eller [ladda ner MP4](demo/Prevento_demo.mp4). Manus med tider finns i [`demo/manus.md`](demo/manus.md) och undertexter i [`demo/Prevento_demo.srt`](demo/Prevento_demo.srt).
+Pitchen (med ljud) följd av en genomgång av prototypen med svenska textremsor, 3:22: [spela upp](https://perdixon.github.io/Fastighetskoll/demo/Prevento_pitch_och_demo.mp4) eller [ladda ner MP4](demo/Prevento_pitch_och_demo.mp4). Undertexter till demodelen finns i [`demo/Prevento_pitch_och_demo.srt`](demo/Prevento_pitch_och_demo.srt).
+
+Bara demon (1:48, utan ljud): [spela upp](https://perdixon.github.io/Fastighetskoll/demo/Prevento_demo.mp4). Manus med tider finns i [`demo/manus.md`](demo/manus.md).
 
 [![Risk – startsidan](mockups/bilder/0_Dashboard.png)](https://perdixon.github.io/Fastighetskoll/mockups/html/Dashboard.html)
 
