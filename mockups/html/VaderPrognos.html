@@ -9,8 +9,29 @@
 body{margin:0}
 a{color:#1b7a70}a:hover{color:#125a52}
 </style>
+<style id="pv-shared">
+.pv-header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e2e3e4;padding:10px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-family:Lato,'Segoe UI',Arial,sans-serif;box-sizing:border-box}
+.pv-brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
+.pv-name{font-family:Poppins,sans-serif;font-weight:600;font-size:18px;color:#1b7a70}
+.pv-tier{font-size:12px;font-weight:700;color:#2f2f31;background:#ffcc00;padding:3px 10px;border-radius:22px}
+.pv-nav{display:flex;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none}
+.pv-nav::-webkit-scrollbar{display:none}
+.pv-nav a{padding:8px 12px;border-radius:6px;font-size:15px;text-decoration:none;color:#4d4d4f;white-space:nowrap}
+.pv-nav a:hover{background:#f4f5f6;color:#2f2f31}
+.pv-nav a[aria-current]{background:#fff5cc;color:#2f2f31;font-weight:700}
+.pv-user{display:flex;align-items:center;gap:10px;font-size:14px;color:#64666a;flex:none}
+.pv-avatar{width:34px;height:34px;border-radius:50%;background:#e6f4f2;color:#166a61;display:grid;place-items:center;font-weight:700;font-size:14px}
+.pv-user a{color:#1b7a70;font-size:14px}
+@media (max-width:1100px){.pv-company{display:none}}
+@media (max-width:760px){.pv-header{flex-wrap:wrap;padding:10px 16px;gap:8px}.pv-nav{order:3;width:100%}}
+.pv-demobar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#125a52;color:#fff;padding:8px 16px;font:14px Lato,'Segoe UI',Arial,sans-serif;box-sizing:border-box}
+.pv-demobar a{color:#fff;font-weight:700;text-decoration:none;padding:4px 8px;border-radius:6px}
+.pv-demobar a:hover{background:rgba(255,255,255,.12);color:#fff}
+.pv-demobar span{opacity:.8}
+</style>
 </head>
 <body>
+<div class="pv-demobar" id="pv-demobar"><span>Prevento · prototyp</span><div><a href="Dashboard.html">← Översikten</a><a href="index.html">Alla vyer</a></div></div><script>if(window.top!==window.self){var b=document.getElementById("pv-demobar");b.parentNode.removeChild(b);}</script>
 <div style="width: 390px; height: 844px; box-sizing: border-box; background: #f4f5f6; font-family: Lato, 'Segoe UI', Arial, sans-serif; color: #2f2f31; padding: 24px 20px 20px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; flex-direction: column; gap: 4px">
 <p style="margin: 0; font-size: 14px; color: #64666a">Förvarning · måndag 2026-01-12</p>
