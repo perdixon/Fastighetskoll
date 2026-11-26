@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Veckans besked från assistenten</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1b7a70}a:hover{color:#125a52}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f4f5f6; font-family: Lato, 'Segoe UI', Arial, sans-serif; color: #2f2f31; padding: 24px 20px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; font-size: 14px; color: #64666a">Veckans besked · måndag 7 december</p>
+<h1 style="margin: 0; font-family: Poppins, 'Segoe UI', sans-serif; font-weight: 600; font-size: 24px; line-height: 1.3">Tre beslut den här veckan</h1>
+</div>
+<article style="background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; color: #8c1d18; background: #fdecea; padding: 3px 10px; border-radius: 22px">Gör nu</span>
+<h2 style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.35"><span style="color: #64666a">1.</span> Kvarngatan 12: kontrollera värmepumpen före lördag</h2>
+<p style="margin: 0; font-size: 14px; color: #4d4d4f; line-height: 1.45">Den startar ovanligt ofta, och det blir −15 °C på lördag.</p>
+<div style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 8px">
+<button type="button" style="height: 44px; border-radius: 8px; background: #1b7a70; border: none; color: #ffffff; font-family: inherit; font-size: 14px; font-weight: 700">Skapa felanmälan</button>
+<button type="button" style="height: 44px; border-radius: 8px; background: #ffffff; border: 1px solid #1b7a70; color: #1b7a70; font-family: inherit; font-size: 14px; font-weight: 700">Senare</button>
+</div>
+</article>
+<article style="background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; color: #8a3b00; background: #fdf4eb; padding: 3px 10px; border-radius: 22px">Planera</span>
+<h2 style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.35"><span style="color: #64666a">2.</span> Storgatan 9A: byt pumpen i samma beställning</h2>
+<p style="margin: 0; font-size: 14px; color: #4d4d4f; line-height: 1.45">Då slipper du en extra utryckning. Ryms i decemberbudgeten.</p>
+<div style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 8px">
+<button type="button" style="height: 44px; border-radius: 8px; background: #1b7a70; border: none; color: #ffffff; font-family: inherit; font-size: 14px; font-weight: 700">Lägg till</button>
+<button type="button" style="height: 44px; border-radius: 8px; background: #ffffff; border: 1px solid #1b7a70; color: #1b7a70; font-family: inherit; font-size: 14px; font-weight: 700">Senare</button>
+</div>
+</article>
+<article style="background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="align-self: flex-start; font-size: 12px; font-weight: 700; color: #166a61; background: #e6f4f2; padding: 3px 10px; border-radius: 22px">Investera</span>
+<h2 style="margin: 0; font-size: 16px; font-weight: 700; line-height: 1.35"><span style="color: #64666a">3.</span> Bryggvägen 3: läckagesensorer i januari</h2>
+<p style="margin: 0; font-size: 14px; color: #4d4d4f; line-height: 1.45">Tre läckor senaste året och ingen sensor som varnar.</p>
+<div style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 8px">
+<button type="button" style="height: 44px; border-radius: 8px; background: #1b7a70; border: none; color: #ffffff; font-family: inherit; font-size: 14px; font-weight: 700">Planera januari</button>
+<button type="button" style="height: 44px; border-radius: 8px; background: #ffffff; border: 1px solid #1b7a70; color: #1b7a70; font-family: inherit; font-size: 14px; font-weight: 700">Nej tack</button>
+</div>
+</article>
+<p style="margin: 0; font-size: 14px; color: #4d4d4f; line-height: 1.5">Allt annat kan vänta. Jag säger till om något ändras.</p>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; gap: 8px; background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 6px">
+<label for="fraga-m" style="position: absolute; left: -9999px">Fråga assistenten</label>
+<input id="fraga-m" type="text" placeholder="Fråga assistenten …" style="flex-grow: 1; min-width: 0; height: 44px; border: none; padding: 0 10px; font-family: inherit; font-size: 15px; background: transparent">
+<button type="button" aria-label="Prata med assistenten" style="width: 44px; height: 44px; border-radius: 8px; background: #1b7a70; border: none; color: #ffffff; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M12 18v3"></path></svg></button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Kom igång – välj fastighetssystem</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1b7a70}a:hover{color:#125a52}
+</style>
+</helmet>
+<div style="box-sizing: border-box; min-height: 860px; background: #f4f5f6; font-family: Lato, 'Segoe UI', Arial, sans-serif; color: #2f2f31; display: flex; flex-direction: column">
+<header style="background: #ffffff; border-bottom: 1px solid #e2e3e4; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<p style="margin: 0; font-family: Poppins, sans-serif; font-weight: 600; font-size: 18px; color: #1b7a70">Fastighetskoll</p>
+<ol aria-label="Steg" style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px">
+<li style="display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 22px; background: #1b7a70; color: #ffffff; font-weight: 700">1 Välj system</li>
+<li style="display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 22px; background: #eff1f2; color: #64666a">2 Komponenter</li>
+<li style="display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 22px; background: #eff1f2; color: #64666a">3 Uppkoppling</li>
+<li style="display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 22px; background: #eff1f2; color: #64666a">4 Klart</li>
+</ol>
+</header>
+<main style="width: 100%; max-width: 1040px; margin: 0 auto; padding: 40px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-family: Poppins, 'Segoe UI', sans-serif; font-weight: 600; font-size: 30px">Var finns dina fastigheter idag?</h1>
+<p style="margin: 0; font-size: 17px; color: #4d4d4f; line-height: 1.5">Vi hämtar fastigheter och komponenter därifrån, så du slipper skriva in något.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<button type="button" aria-pressed="true" style="text-align: left; font-family: inherit; color: inherit; background: #ffffff; border: 2px solid #1b7a70; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; min-height: 170px">
+<span style="display: flex; justify-content: space-between; align-items: center; width: 100%"><span style="font-size: 18px; font-weight: 700">Hogia DinHyresvärd</span><span style="font-size: 13px; font-weight: 700; color: #166a61; background: #e6f4f2; padding: 3px 10px; border-radius: 22px">✓ Vald</span></span>
+<span style="font-size: 15px; color: #4d4d4f; line-height: 1.5">Direktkoppling. Logga in med ditt vanliga konto, klart på en minut.</span>
+<span style="margin-top: auto; font-size: 13px; font-weight: 700; color: #1b7a70">Snabbast</span>
+</button>
+<button type="button" aria-pressed="false" style="text-align: left; font-family: inherit; color: inherit; background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; min-height: 170px">
+<span style="font-size: 18px; font-weight: 700">Vitec</span>
+<span style="font-size: 15px; color: #4d4d4f; line-height: 1.5">Koppla med en API-nyckel från Vitec.</span>
+</button>
+<button type="button" aria-pressed="false" style="text-align: left; font-family: inherit; color: inherit; background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; min-height: 170px">
+<span style="font-size: 18px; font-weight: 700">Pythagoras</span>
+<span style="font-size: 15px; color: #4d4d4f; line-height: 1.5">Koppla med en API-nyckel. Komponenterna hämtas från underhållsplanen.</span>
+</button>
+<button type="button" aria-pressed="false" style="text-align: left; font-family: inherit; color: inherit; background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; min-height: 170px">
+<span style="font-size: 18px; font-weight: 700">Pigello</span>
+<span style="font-size: 15px; color: #4d4d4f; line-height: 1.5">Koppla med en API-nyckel från Pigello.</span>
+</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px">
+<a href="#">Annat system eller inget? Ladda upp en Excel-fil</a>
+<a href="#">Börja från noll och fota typskyltar med mobilen</a>
+</div>
+<section style="background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 20px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 17px; font-weight: 700">Det här hämtar vi</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #4d4d4f; line-height: 1.5">
+<li>Fastigheter och adresser</li>
+<li>Komponenter från underhållsplanen eller komponentregistret</li>
+<li>Felanmälningar från de senaste tre åren, för att räkna ut din besparing</li>
+</ul>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start; background: #e6f4f2; border-radius: 8px; padding: 16px">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#166a61" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+<p style="margin: 0; font-size: 15px; color: #166a61; line-height: 1.5"><strong>Vi läser bara.</strong> Vi ändrar ingenting i ditt fastighetssystem, och du kan koppla bort oss när du vill.</p>
+</div>
+</section>
+<div style="display: flex; justify-content: flex-end">
+<a href="Onb2Komponenter.dc.html" style="display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 32px; border-radius: 8px; background: #1b7a70; color: #ffffff; font-size: 17px; font-weight: 700; text-decoration: none">Koppla DinHyresvärd</a>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

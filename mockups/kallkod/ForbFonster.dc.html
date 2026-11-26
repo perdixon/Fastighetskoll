@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Larm – fönster öppet i kylan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1b7a70}a:hover{color:#125a52}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #f4f5f6; font-family: Lato, 'Segoe UI', Arial, sans-serif; color: #2f2f31; padding: 20px 20px 20px; display: flex; flex-direction: column; gap: 12px">
+<a href="ForbVakt.dc.html" style="display: inline-flex; align-items: center; gap: 6px; min-height: 40px; font-size: 15px; font-weight: 700; text-decoration: none; color: #1b7a70"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg>Tillbaka</a><div style="background: #fdecea; border: 1px solid #b3261e; border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 15px; font-weight: 700; color: #8c1d18">Nytt larm · i dag 14:32</p>
+<p style="margin: 0; font-size: 13px; color: #8c1d18">Åtgärda nu · det är −9 °C ute</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-family: Poppins, 'Segoe UI', sans-serif; font-weight: 600; font-size: 23px; line-height: 1.3">Står ett fönster öppet?</h1>
+<p style="margin: 0; font-size: 14px; color: #64666a">Storgatan 9A · lgh 1002</p>
+</div>
+<div style="background: #ffffff; border: 1px solid #dcdddf; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; align-items: end; height: 60px; border-bottom: 1px solid #bcbec0"><span style="display: block; height: 53px; background: #378add; border-radius: 3px 3px 0 0"></span><span style="display: block; height: 53px; background: #378add; border-radius: 3px 3px 0 0"></span><span style="display: block; height: 51px; background: #378add; border-radius: 3px 3px 0 0"></span><span style="display: block; height: 43px; background: #378add; border-radius: 3px 3px 0 0"></span><span style="display: block; height: 38px; background: #378add; border-radius: 3px 3px 0 0"></span><span style="display: block; height: 36px; background: #378add; border-radius: 3px 3px 0 0"></span></div><div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px"><span style="text-align: center; font-size: 11px; color: #64666a">13:50</span><span style="text-align: center; font-size: 11px; color: #64666a">14:00</span><span style="text-align: center; font-size: 11px; color: #64666a">14:10</span><span style="text-align: center; font-size: 11px; color: #64666a">14:20</span><span style="text-align: center; font-size: 11px; color: #64666a">14:30</span><span style="text-align: center; font-size: 11px; color: #64666a">nu</span></div><span style="font-size: 12px; color: #64666a">Temperatur i lägenheten, grader.</span></div>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4d4d4f">Temperaturen har sjunkit från 21 till 14 grader på 40 minuter, samtidigt som elementen går för fullt. Det ser ut som ett fönster som står öppet.</p>
+<p style="margin: 0; font-size: 14px; color: #8c1d18; font-weight: 700">Värmen som går ut kostar ≈ [belopp] kr per timme. Står det öppet i natt kan elementen frysa.</p>
+</div>
+<div style="background: #e6f4f2; border-radius: 10px; padding: 10px 12px; font-size: 14px; line-height: 1.45; color: #166a61"><span style="display: block; font-size: 12px; font-weight: 700; margin-bottom: 4px">Förslag på sms</span>Hej! Det ser ut som att ett fönster står öppet i din lägenhet. Det är kallt ute, så stäng det gärna när du kan. /Bryggans Fastigheter</div>
+<div style="flex-grow: 1"></div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<button type="button" style="height: 50px; border-radius: 8px; background: #1b7a70; border: none; color: #ffffff; font-family: inherit; font-size: 16px; font-weight: 700">Skicka sms till hyresgästen</button>
+<a href="tel:[nummer]" style="display: flex; align-items: center; justify-content: center; height: 46px; border-radius: 8px; background: #ffffff; border: 1px solid #1b7a70; color: #1b7a70; font-size: 15px; font-weight: 700; text-decoration: none">Ring hyresgästen</a>
+</div>
+<p style="margin: 0; font-size: 12px; color: #64666a; line-height: 1.4">Upptäckt av rumssensorn. Utan rumssensor ser vi det på att värmeförbrukningen stiger utan att det blivit kallare ute.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
