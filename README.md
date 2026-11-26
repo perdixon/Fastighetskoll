@@ -1,10 +1,10 @@
-# Fastighetskoll
+# Prevento
 
 > Hackathon-koncept: prediktivt underhåll med IoT-sensorer, förbrukningsdata och AI för mindre fastighetsbolag.
 
 **▶ [Klicka runt i prototypen](https://perdixon.github.io/Fastighetskoll/)** · [Alla vyer](https://perdixon.github.io/Fastighetskoll/mockups/html/index.html)
 
-Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, och då är felet redan akut och dyrt. Fastighetskoll samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar och gör om den till klara besked: **vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.**
+Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, och då är felet redan akut och dyrt. Prevento samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar och gör om den till klara besked: **vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.**
 
 [![Översikt](mockups/bilder/0_Dashboard.png)](https://perdixon.github.io/Fastighetskoll/mockups/html/Dashboard.html)
 

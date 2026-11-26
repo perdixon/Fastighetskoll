@@ -1,6 +1,6 @@
-# Fastighetskoll – beräkningsmodell
+# Prevento – beräkningsmodell
 
-Modellen finns som Excel i `berakningsmodell/Fastighetskoll_berakningsmodell.xlsx` med tre flikar. Gula celler är indata. Värdena nedan är exempel och antaganden om inget annat anges.
+Modellen finns som Excel i `berakningsmodell/Prevento_berakningsmodell.xlsx` med tre flikar. Gula celler är indata. Värdena nedan är exempel och antaganden om inget annat anges.
 
 ## 1. Kundkalkyl – lönar det sig för kunden?
 

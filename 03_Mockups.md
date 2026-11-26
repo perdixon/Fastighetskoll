@@ -1,4 +1,4 @@
-# Fastighetskoll – mockups
+# Prevento – mockups
 
 Alla 26 vyer finns som bilder i `mockups/bilder/`, som klickbara HTML-filer i `mockups/html/` och som originalfiler i `mockups/kallkod/`. Siffran först i bildernas filnamn anger sidan. Alla siffror och adresser är exempeldata.
 

@@ -1,6 +1,6 @@
-# Fastighetskoll – läs mig först
+# Prevento – läs mig först
 
-Det här paketet samlar allt som tagits fram om **Fastighetskoll** (arbetsnamn): en tjänst för prediktivt underhåll med IoT-sensorer, förbrukningsdata och AI, riktad till mindre fastighetsbolag. Tjänsten är tänkt att byggas av Hogia Fastighetssystem med djupast integration mot DinHyresvärd, men även fungera mot Vitec, Pythagoras och Pigello.
+Det här paketet samlar allt som tagits fram om **Prevento**: en tjänst för prediktivt underhåll med IoT-sensorer, förbrukningsdata och AI, riktad till mindre fastighetsbolag. Tjänsten är tänkt att byggas av Hogia Fastighetssystem med djupast integration mot DinHyresvärd, men även fungera mot Vitec, Pythagoras och Pigello.
 
 Allt material är koncept och mockups. Siffror i mockuperna är exempeldata om inget annat anges. Källor finns i `04_Kallor.md`.
 
@@ -12,7 +12,7 @@ Allt material är koncept och mockups. Siffror i mockuperna är exempeldata om i
 | `02_Berakningsmodell.md` | Alla formler, standardvärden och faktortabeller i klartext. |
 | `03_Mockups.md` | Beskrivning av alla 26 vyer, sida för sida, samt färger och typsnitt som används. |
 | `04_Kallor.md` | Källor med länkar för de fakta som används. |
-| `berakningsmodell/Fastighetskoll_berakningsmodell.xlsx` | Kalkylen med tre flikar: Kundkalkyl, Larmmodell och Faktorer. Alla formler är levande. |
+| `berakningsmodell/Prevento_berakningsmodell.xlsx` | Kalkylen med tre flikar: Kundkalkyl, Larmmodell och Faktorer. Alla formler är levande. |
 | `mockups/bilder/` | Skärmbilder (PNG) av alla vyer. Siffran först i filnamnet anger vilken sida vyn hör till. |
 | `mockups/html/` | Alla vyer som fristående HTML-filer. Öppna `index.html` för att klicka runt. |
 | `mockups/kallkod/` | Originalfilerna från designytan (`.dc.html`) och `canvas.json` med layout, sidor och anteckningar. |
@@ -21,7 +21,7 @@ Allt material är koncept och mockups. Siffror i mockuperna är exempeldata om i
 
 Ladda upp hela mappen (eller zip-filen) och skriv till exempel:
 
-> Det här är ett konceptpaket för Fastighetskoll, en tjänst för prediktivt underhåll för mindre fastighetsbolag. Läs `00_LAS_MIG_FORST.md` och `01_Koncept.md` först, titta sedan på bilderna i `mockups/bilder`. Jag vill att du hjälper mig att [ta fram en säljpresentation / skriva en kravspecifikation / bygga en prototyp / ta fram en affärsplan].
+> Det här är ett konceptpaket för Prevento, en tjänst för prediktivt underhåll för mindre fastighetsbolag. Läs `00_LAS_MIG_FORST.md` och `01_Koncept.md` först, titta sedan på bilderna i `mockups/bilder`. Jag vill att du hjälper mig att [ta fram en säljpresentation / skriva en kravspecifikation / bygga en prototyp / ta fram en affärsplan].
 
 ## Viktiga beslut hittills
 

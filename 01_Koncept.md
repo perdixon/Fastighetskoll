@@ -1,8 +1,8 @@
-# Fastighetskoll – koncept
+# Prevento – koncept
 
 ## 1. Kort om idén
 
-Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer. Då är felet redan akut och dyrt. Fastighetskoll samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar, och gör om den till klara besked: vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.
+Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer. Då är felet redan akut och dyrt. Prevento samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar, och gör om den till klara besked: vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.
 
 Värdet växer med antalet kunder. Med data från många fastighetsägare lär sig modellerna hur komponenter beter sig innan de går sönder, och kunderna kan jämföra sig med liknande hus.
 
