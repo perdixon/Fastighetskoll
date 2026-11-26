@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prevento – mobilvyer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+  /* Visar en eller flera mobilvyer i telefonram. ?p=Larm,VaderKallt&l=Etikett1,Etikett2 */
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{background:#EFF2EC;font-family:Inter,Arial,sans-serif;color:#0F1A17;display:flex;align-items:flex-start;justify-content:center;gap:72px;padding-top:34px;overflow:hidden}
+  .col{display:flex;flex-direction:column;align-items:center;gap:14px}
+  .label{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;font-size:20px;padding:6px 16px;border-radius:999px;background:#fff;border:1px solid #D6DDD4}
+  .label.hot{background:#FF6A3D;border-color:#FF6A3D}
+  .phone{width:calc(390px * var(--s) + 24px);height:calc(844px * var(--s) + 24px);padding:12px;border-radius:52px;background:#0F1A17;box-shadow:0 8px 32px rgba(15,26,23,.18)}
+  .screen{width:calc(390px * var(--s));height:calc(844px * var(--s));border-radius:40px;overflow:hidden;background:#fff;position:relative}
+  .screen iframe{width:390px;height:844px;border:0;transform:scale(var(--s));transform-origin:0 0;position:absolute;left:0;top:0}
+</style>
+</head>
+<body>
+<script>
+  var q = new URLSearchParams(location.search);
+  var pages = (q.get('p') || 'Larm').split(',');
+  var labels = (q.get('l') || '').split(',');
+  var s = q.get('s') || (labels[0] ? 0.70 : 0.74);
+  document.body.style.setProperty('--s', s);
+  pages.forEach(function (p, i) {
+    var col = document.createElement('div'); col.className = 'col';
+    if (labels[i]) {
+      var l = document.createElement('div');
+      l.className = 'label' + (labels[i].charAt(0) === '!' ? ' hot' : '');
+      l.textContent = labels[i].replace(/^!/, '');
+      col.appendChild(l);
+    }
+    var ph = document.createElement('div'); ph.className = 'phone';
+    ph.innerHTML = '<div class="screen"><iframe scrolling="no" name="ph' + i + '" src="../mockups/html/' + p + '.html"></iframe></div>';
+    col.appendChild(ph);
+    document.body.appendChild(col);
+  });
+</script>
+</body>
+</html>

@@ -6,6 +6,12 @@
 
 Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, och då är felet redan akut och dyrt. Prevento samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar och gör om den till klara besked: **vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.**
 
+## Produktdemo
+
+[![Se produktdemon (1:48)](demo/poster.png)](https://perdixon.github.io/Fastighetskoll/demo/Prevento_demo.mp4)
+
+En 1:48 lång genomgång med svenska textremsor: [spela upp videon](https://perdixon.github.io/Fastighetskoll/demo/Prevento_demo.mp4) eller [ladda ner MP4](demo/Prevento_demo.mp4). Manus med tider finns i [`demo/manus.md`](demo/manus.md) och undertexter i [`demo/Prevento_demo.srt`](demo/Prevento_demo.srt).
+
 [![Risk – startsidan](mockups/bilder/0_Dashboard.png)](https://perdixon.github.io/Fastighetskoll/mockups/html/Dashboard.html)
 
 <p align="center">
@@ -49,6 +55,7 @@ Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, o
 | [`mockups/bilder/`](mockups/bilder/) | Skärmbilder av alla vyer. |
 | [`mockups/html/`](mockups/html/) | Klickbar prototyp – öppna `index.html` lokalt eller via länken ovan. |
 | [`mockups/kallkod/`](mockups/kallkod/) | Originalfilerna från designytan och `canvas.json` (i den gamla turkosa stilen). |
+| [`demo/`](demo/) | Produktdemon som MP4, manus, undertexter och skriptet som spelar in den (`python demo/record_demo.py`). |
 | [`design/`](design/) | Preventos styleguide: PDF, logotyper, typsnitt och design tokens för CSS, Figma och Tailwind. |
 
 Bakgrund och viktiga beslut finns i [`00_LAS_MIG_FORST.md`](00_LAS_MIG_FORST.md).

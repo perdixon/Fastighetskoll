@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prevento – demo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+  /* Titel- och slutkort för demovideon. ?k=intro eller ?k=outro */
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{background:#0F1A17;color:#EFF2EC;font-family:Inter,Arial,sans-serif;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center;position:relative;z-index:1}
+  .wrap img{height:150px;width:auto;opacity:0;transform:translateY(12px);animation:in 700ms cubic-bezier(.2,.7,.2,1) 150ms forwards}
+  .sub{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;font-size:28px;letter-spacing:-0.01em;color:#9FB1A8;opacity:0;animation:in 700ms cubic-bezier(.2,.7,.2,1) 650ms forwards}
+  .url{font-size:22px;color:#C8F25A;opacity:0;animation:in 700ms cubic-bezier(.2,.7,.2,1) 1100ms forwards}
+  .glow{position:absolute;width:900px;height:900px;border-radius:50%;background:#C8F25A;opacity:.06;right:-300px;bottom:-420px}
+  @keyframes in{to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+  <img src="../design/logo/prevento-logo-tagline-pa-mork.svg" alt="Prevento – Know before it breaks.">
+  <div class="sub" id="sub">Produktdemo</div>
+  <div class="url" id="url"></div>
+</div>
+<script>
+  var k = new URLSearchParams(location.search).get('k');
+  if (k === 'outro') {
+    document.getElementById('sub').textContent = 'Stoppa felen innan de kostar.';
+    document.getElementById('url').textContent = 'Prova prototypen: perdixon.github.io/Fastighetskoll';
+  } else {
+    document.getElementById('sub').textContent = 'Prediktivt underhåll för mindre fastighetsbolag';
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+1
+00:00:04,593 --> 00:00:12,365
+Prevento gör sensorer, förbrukning och väder till klara besked om vad som behöver göras.
+
+2
+00:00:12,615 --> 00:00:19,227
+Startsidan visar direkt det viktigaste: kyla är på väg, och en värmepump ligger i riskzonen.
+
+3
+00:00:19,477 --> 00:00:27,683
+Varje risk i klartext: vad det gäller, vad det kostar att agera nu och vad det kostar att vänta.
+
+4
+00:00:27,933 --> 00:00:31,709
+Klart med ett klick. Listan och siffrorna uppdateras direkt.
+
+5
+00:00:31,959 --> 00:00:39,009
+De två största riskerna har autopiloten redan hanterat: service är bokad till fredag.
+
+6
+00:00:39,259 --> 00:00:47,178
+Fastigheterna rangordnas efter förväntad kostnad. Låg datatäckning visas som osäkerhet, inte som låg risk.
+
+7
+00:00:47,428 --> 00:00:55,073
+Elpatronen går allt oftare. Det är ett tidigt tecken på att värmepumpen håller på att ge upp.
+
+8
+00:00:55,323 --> 00:01:01,368
+Risk = sannolikhet × konsekvens. Sensorerna ger sannolikheten, komponent, väder och historik ger konsekvensen.
+
+9
+00:01:01,618 --> 00:01:05,735
+Heatmapen visar var risken sitter: värme står för två tredjedelar av den förväntade kostnaden.
+
+10
+00:01:05,985 --> 00:01:13,100
+Samma fel, olika väder. Vid +8° kan det vänta två dagar. Vid −14° är det akut.
+
+11
+00:01:13,350 --> 00:01:18,823
+Larmet kommer i mobilen: vad som händer, hur bråttom det är och vad det kostar.
+
+12
+00:01:19,073 --> 00:01:24,266
+Felanmälan skapas automatiskt i fastighetssystemet, med sensorns underlag.
+
+13
+00:01:24,516 --> 00:01:29,958
+Med autopiloten agerar Prevento själv, inom en fullmakt som du bestämmer.
+
+14
+00:01:30,208 --> 00:01:33,930
+Inköp kräver alltid ditt godkännande. Allt loggas och rapporteras till dig.
+
+15
+00:01:34,180 --> 00:01:44,061
+Går en åtgärd över gränsen frågar autopiloten dig. Ett klick i mobilen räcker.
