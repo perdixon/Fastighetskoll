@@ -6,7 +6,7 @@
 
 Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, och då är felet redan akut och dyrt. Prevento samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar och gör om den till klara besked: **vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.**
 
-[![Översikt](mockups/bilder/0_Dashboard.png)](https://perdixon.github.io/Fastighetskoll/mockups/html/Dashboard.html)
+[![Risk – startsidan](mockups/bilder/0_Dashboard.png)](https://perdixon.github.io/Fastighetskoll/mockups/html/Dashboard.html)
 
 <p align="center">
   <img src="mockups/bilder/1_Main.png" width="30%" alt="Hem">
@@ -27,7 +27,7 @@ Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, o
 
 ## Mockups
 
-28 vyer: inloggning och översikt (dashboard) plus 26 vyer på sex sidor. Börja på [inloggningen](https://perdixon.github.io/Fastighetskoll/mockups/html/Login.html). Se [`03_Mockups.md`](03_Mockups.md) för en beskrivning av varje vy.
+28 vyer: inloggning och startsidan Risk plus 26 vyer på sex sidor. Börja på [inloggningen](https://perdixon.github.io/Fastighetskoll/mockups/html/Login.html). Se [`03_Mockups.md`](03_Mockups.md) för en beskrivning av varje vy.
 
 | Grundflöde | Larm med väder | Onboarding |
 |---|---|---|
