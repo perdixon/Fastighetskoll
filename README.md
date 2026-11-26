@@ -6,6 +6,8 @@
 
 Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, och då är felet redan akut och dyrt. Fastighetskoll samlar data från sensorer, styrsystem, el-, vatten- och värmemätare, väderprognoser och felanmälningar och gör om den till klara besked: **vad håller på att gå sönder, hur bråttom är det, vad kostar det att vänta och vad ska jag göra.**
 
+[![Översikt](mockups/bilder/0_Dashboard.png)](https://perdixon.github.io/Fastighetskoll/mockups/html/Dashboard.html)
+
 <p align="center">
   <img src="mockups/bilder/1_Main.png" width="30%" alt="Hem">
   <img src="mockups/bilder/1_Larm.png" width="30%" alt="Larm i klartext">
@@ -25,7 +27,7 @@ Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, o
 
 ## Mockups
 
-26 vyer på sex sidor. Se [`03_Mockups.md`](03_Mockups.md) för en beskrivning av varje vy.
+28 vyer: inloggning och översikt (dashboard) plus 26 vyer på sex sidor. Börja på [inloggningen](https://perdixon.github.io/Fastighetskoll/mockups/html/Login.html). Se [`03_Mockups.md`](03_Mockups.md) för en beskrivning av varje vy.
 
 | Grundflöde | Larm med väder | Onboarding |
 |---|---|---|
@@ -41,7 +43,7 @@ Mindre fastighetsbolag upptäcker oftast fel först när en hyresgäst ringer, o
 |---|---|
 | [`01_Koncept.md`](01_Koncept.md) | Hela konceptet: problem, målgrupp, nivåer, arkitektur, sensorer, riskmodell, väder, autopilot, risker och öppna frågor. |
 | [`02_Berakningsmodell.md`](02_Berakningsmodell.md) | Formler, standardvärden och faktortabeller. |
-| [`03_Mockups.md`](03_Mockups.md) | Alla 26 vyer, färger och typsnitt. |
+| [`03_Mockups.md`](03_Mockups.md) | Alla vyer, färger och typsnitt. |
 | [`04_Kallor.md`](04_Kallor.md) | Källor för de fakta som används. |
 | [`berakningsmodell/`](berakningsmodell/) | Kalkylen (Excel) med flikarna Kundkalkyl, Larmmodell och Faktorer. |
 | [`mockups/bilder/`](mockups/bilder/) | Skärmbilder av alla vyer. |

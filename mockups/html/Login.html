@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logga in – Fastighetskoll</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600&amp;display=swap">
+<style>
+:root{
+  --primary:#1b7a70; --primary-dark:#125a52; --teal:#2ba498; --teal-light:#e6f4f2; --teal-text:#166a61;
+  --ink:#2f2f31; --body:#4d4d4f; --muted:#64666a; --bg:#f4f5f6; --border:#dcdddf;
+  --yellow:#ffcc00; --warn-bg:#fdf4eb; --warn-text:#8a3b00;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--primary)}a:hover{color:var(--primary-dark)}
+.page{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+
+/* Brand side */
+.brand{position:relative;overflow:hidden;color:#fff;padding:48px 56px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;
+  background:radial-gradient(1200px 600px at -10% 110%, #2ba498 0%, transparent 55%), linear-gradient(150deg,#1b7a70 0%,#125a52 100%)}
+.brand::after{content:"";position:absolute;right:-160px;top:-160px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(255,255,255,.12);box-shadow:0 0 0 70px rgba(255,255,255,.03),0 0 0 140px rgba(255,255,255,.02)}
+.logo{display:flex;align-items:center;gap:12px;font-family:Poppins,sans-serif;font-weight:600;font-size:22px;position:relative;z-index:1}
+.logo-mark{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.14);display:grid;place-items:center}
+.pitch{position:relative;z-index:1;max-width:520px}
+.pitch h1{font-family:Poppins,sans-serif;font-weight:600;font-size:40px;line-height:1.15;margin:0 0 16px}
+.pitch h1 em{font-style:normal;color:var(--yellow)}
+.pitch p{font-size:18px;line-height:1.55;margin:0 0 28px;color:rgba(255,255,255,.88)}
+.points{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+.points li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45}
+.points svg{flex:none;margin-top:1px}
+
+.preview{position:relative;z-index:1;align-self:flex-start;background:#fff;color:var(--ink);border-radius:14px;padding:16px 18px;width:100%;max-width:400px;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:8px;transform:rotate(-1.5deg)}
+.preview-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:22px;white-space:nowrap}
+.chip.warn{background:var(--warn-bg);color:var(--warn-text)}
+.preview p{margin:0;font-size:14px;line-height:1.45;color:var(--body)}
+.preview strong{font-size:15px;color:var(--ink)}
+.preview small{font-size:12px;color:var(--muted)}
+
+/* Form side */
+.form-side{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:48px 24px;background:#fff}
+.card{width:100%;max-width:400px;display:flex;flex-direction:column;gap:22px}
+.card h2{font-family:Poppins,sans-serif;font-weight:600;font-size:30px;margin:0}
+.card .lead{margin:6px 0 0;color:var(--body);font-size:16px}
+form{display:flex;flex-direction:column;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:var(--ink)}
+.input{height:48px;border:1px solid var(--border);border-radius:8px;padding:0 14px;font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:#fff;transition:border-color .15s, box-shadow .15s}
+.input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(27,122,112,.18)}
+.pw{position:relative}
+.pw .input{width:100%;padding-right:72px}
+.pw button{position:absolute;right:6px;top:6px;height:36px;padding:0 10px;border:0;background:none;color:var(--primary);font:inherit;font-size:14px;font-weight:700;cursor:pointer;border-radius:6px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.check{flex-direction:row;align-items:center;gap:8px;font-weight:400;color:var(--body)}
+.check input{width:18px;height:18px;accent-color:var(--primary)}
+.btn{height:48px;border-radius:8px;font:inherit;font-size:16px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;transition:background .15s}
+.btn-primary{background:var(--primary);color:#fff;border:0}
+.btn-primary:hover{background:var(--primary-dark);color:#fff}
+.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--border)}
+.btn-secondary:hover{background:var(--bg);color:var(--ink)}
+.divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:var(--border)}
+.signup{margin:0;font-size:15px;color:var(--body);text-align:center}
+.note{margin:0;font-size:12px;color:var(--muted);text-align:center;line-height:1.5}
+
+@media (max-width: 900px){
+  .page{grid-template-columns:1fr}
+  .brand{padding:28px 24px;gap:24px}
+  .pitch h1{font-size:30px}
+  .pitch p{font-size:16px;margin-bottom:0}
+  .points,.preview{display:none}
+  .form-side{padding:32px 16px}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <section class="brand" aria-label="Om Fastighetskoll">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 15l2 2 4-4"/></svg>
+      </span>
+      Fastighetskoll
+    </div>
+
+    <div class="pitch">
+      <h1>Se felen <em>innan</em> hyresgästen ringer.</h1>
+      <p>Sensorer, förbrukningsdata och väder blir till klara besked: vad håller på att gå sönder, hur bråttom är det och vad det kostar att vänta.</p>
+      <ul class="points">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Larm i klartext, inga grafer att tolka</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Felanmälan skapas automatiskt i ditt fastighetssystem</li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffcc00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Prioritet som tar hänsyn till kylan som är på väg</li>
+      </ul>
+    </div>
+
+    <div class="preview" aria-hidden="true">
+      <div class="preview-top"><small>Kvarngatan 12 · i dag 06:40</small><span class="chip warn">Åtgärda före lördag</span></div>
+      <strong>Värmepumpen startar tre gånger oftare än normalt</strong>
+      <p>−15 °C väntas på lördag. Ett stopp då kan ge frysskador. Kontroll är bokad till fredag.</p>
+    </div>
+  </section>
+
+  <main class="form-side">
+    <div class="card">
+      <div>
+        <h2>Logga in</h2>
+        <p class="lead">Välkommen tillbaka. Logga in för att se läget i dina fastigheter.</p>
+      </div>
+
+      <form id="login" novalidate>
+        <label>E-post
+          <input class="input" type="email" name="email" placeholder="namn@foretag.se" autocomplete="off">
+        </label>
+        <label>Lösenord
+          <span class="pw">
+            <input class="input" id="pw" type="password" name="pw" placeholder="••••••••" autocomplete="off">
+            <button type="button" id="toggle" aria-controls="pw">Visa</button>
+          </span>
+        </label>
+        <div class="row">
+          <label class="check"><input type="checkbox" checked> Kom ihåg mig</label>
+          <a href="#">Glömt lösenordet?</a>
+        </div>
+        <button class="btn btn-primary" type="submit">Logga in</button>
+      </form>
+
+      <div class="divider">eller</div>
+
+      <a class="btn btn-secondary" href="Dashboard.html">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        Logga in med e-legitimation
+      </a>
+
+      <p class="signup">Ny kund? <a href="Onb1System.html">Kom igång på tio minuter</a></p>
+      <p class="note">Mockup från en hackathon. Inloggningen är inte kopplad till något och inga uppgifter skickas.</p>
+    </div>
+  </main>
+</div>
+<script>
+  // Mockup: inga uppgifter läses eller skickas, knappen går bara vidare till översikten.
+  document.getElementById('login').addEventListener('submit', function (e) {
+    e.preventDefault();
+    window.location.href = 'Dashboard.html';
+  });
+  var pw = document.getElementById('pw'), t = document.getElementById('toggle');
+  t.addEventListener('click', function () {
+    var show = pw.type === 'password';
+    pw.type = show ? 'text' : 'password';
+    t.textContent = show ? 'Dölj' : 'Visa';
+  });
+</script>
+</body>
+</html>

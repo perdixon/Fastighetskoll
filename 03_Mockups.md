@@ -4,6 +4,13 @@ Alla 26 vyer finns som bilder i `mockups/bilder/`, som klickbara HTML-filer i `m
 
 Exempelbolag: "Gerds Fastighets AB" (grundflödet) och "Bryggans Fastigheter AB" (Plus och Autopilot). Exempelfastigheter: Storgatan 9A, Jungmansgatan 1, Kvarngatan 12, Bryggvägen 3, Snäckgatan 4 och Ekbacken 8.
 
+## Sida 0 – Start (webb)
+
+| Fil | Vy | Innehåll |
+|---|---|---|
+| Login | Logga in | Delad vy: budskap och ett exempellarm till vänster, inloggning med e-post och lösenord eller e-legitimation till höger, länk till onboarding för nya kunder. Mockup, inget skickas. |
+| Dashboard | Översikt | Hälsning, ruta om kylan som är på väg, fyra nyckeltal (förväntad kostnad, fel upptäckta före hyresgästen, vatten som rinner i onödan, autopilotens budget), fastigheter sorterade efter förväntad kostnad med datatäckning, elpatronens drifttimmar som diagram, väderprognos, åtgärder som väntar på godkännande, risk per område och senaste händelser från autopiloten. Fungerar i mobil. |
+
 ## Sida 1 – Grundflöde (mobil och DinHyresvärd)
 
 | Fil | Vy | Innehåll |
